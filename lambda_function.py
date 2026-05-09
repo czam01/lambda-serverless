@@ -4,7 +4,7 @@ import os
 import logging
 from boto3.dynamodb.conditions import Key
 
-# Ahora todo debio quedar automatico, los quiero mucho :)
+# Lab 9 de mayo, estamos con Juan, jonathan, david, maria, oscar, lemaster
 
 logger = logging.getLogger()
 logger.setLevel(os.environ.get('LOG_LEVEL', 'INFO'))
