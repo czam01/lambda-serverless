@@ -4,7 +4,7 @@ import os
 import logging
 from boto3.dynamodb.conditions import Key
 
-# Hola a todos, soy un cambio desde la consola haciendo un push por git, los quiero mucho, viva CloudCamp 
+# CAMBIOOOOOOOOO
 
 logger = logging.getLogger()
 logger.setLevel(os.environ.get('LOG_LEVEL', 'INFO'))
